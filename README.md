@@ -1,2 +1,3 @@
-# taobaocrawlusingplaywright
-used to crawl taobao detail page
+这个主要是用于抓取淘宝详情页的，开始我是连接打开商品列表页，为了防止反复启动chrome浏览器，我是假设用户已经打开了chrome浏览器，而且已经打开商品列表的。
+
+如果需要做淘宝或者其他页面的爬虫，可以加微信或者电话：13510809296
